@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Live Data</string>
+    <string name="second">%d detik</string>
+    <string name="winner">King MU!!</string>
+    <string name="next">Ke Second activity</string>
+    <string name="number">Angka</string>
+    <string name="count">Hitung</string>
+</resources>
